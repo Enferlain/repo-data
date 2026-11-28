@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T07:59:08.659Z",
+  "generatedAt": "2026-11-28T20:16:31.007Z",
   "username": "Enferlain",
   "maxAgeDays": 30,
   "source": "github-repo-branches-user-commits-since",
@@ -21,9 +21,9 @@
       "fullName": "Enferlain/data-processing",
       "url": "https://github.com/Enferlain/data-processing",
       "description": "for all kinds of data for ml related stuff, or maybe not who knows",
-      "commits": 120,
+      "commits": 117,
       "totalCommits": null,
-      "recentCommits": 120,
+      "recentCommits": 117,
       "refs": [
         "__dolt_remote_info__",
         "main"
@@ -35,16 +35,16 @@
       "isFork": false,
       "updatedAt": "2026-11-24T20:05:56Z",
       "pushedAt": "2026-11-24T20:06:03Z",
-      "activityScore": 121228
+      "activityScore": 118210
     },
     {
       "name": "sd-scripts",
       "fullName": "Enferlain/sd-scripts",
       "url": "https://github.com/Enferlain/sd-scripts",
       "description": "Personal fork of sd-scripts, adding features and modifications of interest.",
-      "commits": 90,
+      "commits": 87,
       "totalCommits": null,
-      "recentCommits": 90,
+      "recentCommits": 87,
       "refs": [
         "model-strategy-trainer"
       ],
@@ -55,16 +55,16 @@
       "isFork": true,
       "updatedAt": "2026-11-28T00:29:09Z",
       "pushedAt": "2026-11-28T00:29:14Z",
-      "activityScore": 91259
+      "activityScore": 88241
     },
     {
       "name": "pytortch-backend-experiments",
       "fullName": "Enferlain/pytortch-backend-experiments",
       "url": "https://github.com/Enferlain/pytortch-backend-experiments",
       "description": "",
-      "commits": 79,
+      "commits": 76,
       "totalCommits": null,
-      "recentCommits": 79,
+      "recentCommits": 76,
       "refs": [
         "__dolt_remote_info__",
         "scoreboard-and-consolidation-plan"
@@ -76,7 +76,7 @@
       "isFork": false,
       "updatedAt": "2026-11-05T22:53:47Z",
       "pushedAt": "2026-11-06T07:19:09Z",
-      "activityScore": 79567
+      "activityScore": 76549
     },
     {
       "name": "fitting-room",
@@ -97,27 +97,29 @@
       "isFork": false,
       "updatedAt": "2026-11-24T02:40:13Z",
       "pushedAt": "2026-11-26T17:16:57Z",
-      "activityScore": 58202
+      "activityScore": 58184
     },
     {
-      "name": "hermes-safeagents",
-      "fullName": "Enferlain/hermes-safeagents",
-      "url": "https://github.com/Enferlain/hermes-safeagents",
-      "description": "Hermes plugin: SafeAgents-powered local security observation, review and replay (log-only)",
+      "name": "hcom",
+      "fullName": "Enferlain/hcom",
+      "url": "https://github.com/Enferlain/hcom",
+      "description": "Let AI agents message, watch, and spawn each other across terminals. Claude Code, Codex, Antigravity CLI, Cursor CLI, OpenCode, Kilo, Pi, Kimi",
       "commits": 37,
       "totalCommits": null,
       "recentCommits": 37,
       "refs": [
-        "main"
+        "__dolt_remote_info__",
+        "main",
+        "patches/upstream-de33e31"
       ],
-      "scannedBranches": 1,
+      "scannedBranches": 9,
       "stars": 0,
       "forks": 0,
-      "language": "Python",
-      "isFork": false,
-      "updatedAt": "2026-11-25T01:43:59Z",
-      "pushedAt": "2026-11-25T01:44:04Z",
-      "activityScore": 38086
+      "language": "Rust",
+      "isFork": true,
+      "updatedAt": "2026-11-28T14:47:43Z",
+      "pushedAt": "2026-11-28T15:03:31Z",
+      "activityScore": 38492
     }
   ]
 }

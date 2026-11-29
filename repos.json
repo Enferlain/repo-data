@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T07:39:22.402Z",
+  "generatedAt": "2026-11-29T20:39:42.090Z",
   "username": "Enferlain",
   "maxAgeDays": 30,
   "source": "github-repo-branches-user-commits-since",
@@ -21,9 +21,9 @@
       "fullName": "Enferlain/data-processing",
       "url": "https://github.com/Enferlain/data-processing",
       "description": "for all kinds of data for ml related stuff, or maybe not who knows",
-      "commits": 124,
+      "commits": 123,
       "totalCommits": null,
-      "recentCommits": 124,
+      "recentCommits": 123,
       "refs": [
         "__dolt_remote_info__",
         "main"
@@ -35,16 +35,16 @@
       "isFork": false,
       "updatedAt": "2026-11-28T19:19:03Z",
       "pushedAt": "2026-11-28T22:42:10Z",
-      "activityScore": 125332
+      "activityScore": 124313
     },
     {
       "name": "sd-scripts",
       "fullName": "Enferlain/sd-scripts",
       "url": "https://github.com/Enferlain/sd-scripts",
       "description": "Personal fork of sd-scripts, adding features and modifications of interest.",
-      "commits": 87,
+      "commits": 83,
       "totalCommits": null,
-      "recentCommits": 87,
+      "recentCommits": 83,
       "refs": [
         "model-strategy-trainer"
       ],
@@ -55,18 +55,17 @@
       "isFork": true,
       "updatedAt": "2026-11-28T20:18:33Z",
       "pushedAt": "2026-11-28T21:15:54Z",
-      "activityScore": 88253
+      "activityScore": 84234
     },
     {
       "name": "pytortch-backend-experiments",
       "fullName": "Enferlain/pytortch-backend-experiments",
       "url": "https://github.com/Enferlain/pytortch-backend-experiments",
       "description": "",
-      "commits": 75,
+      "commits": 63,
       "totalCommits": null,
-      "recentCommits": 75,
+      "recentCommits": 63,
       "refs": [
-        "__dolt_remote_info__",
         "scoreboard-and-consolidation-plan"
       ],
       "scannedBranches": 3,
@@ -76,7 +75,7 @@
       "isFork": false,
       "updatedAt": "2026-11-05T22:53:47Z",
       "pushedAt": "2026-11-06T07:19:09Z",
-      "activityScore": 75532
+      "activityScore": 63363
     },
     {
       "name": "fitting-room",
@@ -97,7 +96,7 @@
       "isFork": false,
       "updatedAt": "2026-11-24T02:40:13Z",
       "pushedAt": "2026-11-26T17:16:57Z",
-      "activityScore": 58168
+      "activityScore": 58149
     },
     {
       "name": "hcom",
@@ -119,7 +118,7 @@
       "isFork": true,
       "updatedAt": "2026-11-28T22:42:06Z",
       "pushedAt": "2026-11-28T23:51:26Z",
-      "activityScore": 45487
+      "activityScore": 45468
     }
   ]
 }

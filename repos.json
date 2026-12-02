@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T02:29:21.632Z",
+  "generatedAt": "2026-12-02T02:56:17.402Z",
   "username": "Enferlain",
   "maxAgeDays": 30,
   "source": "github-repo-branches-user-commits-since",
@@ -21,9 +21,9 @@
       "fullName": "Enferlain/data-processing",
       "url": "https://github.com/Enferlain/data-processing",
       "description": "for all kinds of data for ml related stuff, or maybe not who knows",
-      "commits": 122,
+      "commits": 114,
       "totalCommits": null,
-      "recentCommits": 122,
+      "recentCommits": 114,
       "refs": [
         "__dolt_remote_info__",
         "main"
@@ -33,18 +33,18 @@
       "forks": 0,
       "language": "Python",
       "isFork": false,
-      "updatedAt": "2026-12-01T01:29:21Z",
-      "pushedAt": "2026-12-01T01:36:20Z",
-      "activityScore": 123349
+      "updatedAt": "2026-12-01T15:43:02Z",
+      "pushedAt": "2026-12-01T15:44:15Z",
+      "activityScore": 115334
     },
     {
       "name": "sd-scripts",
       "fullName": "Enferlain/sd-scripts",
       "url": "https://github.com/Enferlain/sd-scripts",
       "description": "Personal fork of sd-scripts, adding features and modifications of interest.",
-      "commits": 86,
+      "commits": 83,
       "totalCommits": null,
-      "recentCommits": 86,
+      "recentCommits": 83,
       "refs": [
         "model-strategy-trainer"
       ],
@@ -55,27 +55,28 @@
       "isFork": true,
       "updatedAt": "2026-12-01T01:09:51Z",
       "pushedAt": "2026-12-01T01:09:56Z",
-      "activityScore": 87268
+      "activityScore": 84232
     },
     {
       "name": "pytortch-backend-experiments",
       "fullName": "Enferlain/pytortch-backend-experiments",
       "url": "https://github.com/Enferlain/pytortch-backend-experiments",
       "description": "",
-      "commits": 64,
+      "commits": 81,
       "totalCommits": null,
-      "recentCommits": 64,
+      "recentCommits": 81,
       "refs": [
+        "migrate/cubecl-cubek-tile-reduce",
         "scoreboard-and-consolidation-plan"
       ],
-      "scannedBranches": 3,
+      "scannedBranches": 4,
       "stars": 0,
       "forks": 0,
       "language": "Python",
       "isFork": false,
-      "updatedAt": "2026-11-30T21:14:51Z",
-      "pushedAt": "2026-11-30T21:14:57Z",
-      "activityScore": 65192
+      "updatedAt": "2026-12-01T22:40:01Z",
+      "pushedAt": "2026-12-02T00:38:50Z",
+      "activityScore": 82344
     },
     {
       "name": "fitting-room",
@@ -96,16 +97,16 @@
       "isFork": false,
       "updatedAt": "2026-11-24T02:40:13Z",
       "pushedAt": "2026-11-26T17:16:57Z",
-      "activityScore": 58105
+      "activityScore": 58070
     },
     {
       "name": "hcom",
       "fullName": "Enferlain/hcom",
       "url": "https://github.com/Enferlain/hcom",
       "description": "Let AI agents message, watch, and spawn each other across terminals. Claude Code, Codex, Antigravity CLI, Cursor CLI, OpenCode, Kilo, Pi, Kimi",
-      "commits": 44,
+      "commits": 52,
       "totalCommits": null,
-      "recentCommits": 44,
+      "recentCommits": 52,
       "refs": [
         "__dolt_remote_info__",
         "main",
@@ -116,9 +117,9 @@
       "forks": 0,
       "language": "Rust",
       "isFork": true,
-      "updatedAt": "2026-11-28T22:42:06Z",
-      "pushedAt": "2026-11-28T23:51:26Z",
-      "activityScore": 45424
+      "updatedAt": "2026-12-01T21:29:37Z",
+      "pushedAt": "2026-12-01T22:31:02Z",
+      "activityScore": 53492
     }
   ]
 }

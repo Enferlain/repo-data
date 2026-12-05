@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T20:58:16.445Z",
+  "generatedAt": "2026-12-05T07:59:03.007Z",
   "username": "Enferlain",
   "maxAgeDays": 30,
   "source": "github-repo-branches-user-commits-since",
@@ -33,18 +33,18 @@
       "forks": 0,
       "language": "Python",
       "isFork": false,
-      "updatedAt": "2026-12-04T05:47:12Z",
-      "pushedAt": "2026-12-04T05:47:44Z",
-      "activityScore": 109328
+      "updatedAt": "2026-12-05T04:21:13Z",
+      "pushedAt": "2026-12-05T05:10:08Z",
+      "activityScore": 109345
     },
     {
       "name": "sd-scripts",
       "fullName": "Enferlain/sd-scripts",
       "url": "https://github.com/Enferlain/sd-scripts",
       "description": "Personal fork of sd-scripts, adding features and modifications of interest.",
-      "commits": 75,
+      "commits": 74,
       "totalCommits": null,
-      "recentCommits": 75,
+      "recentCommits": 74,
       "refs": [
         "model-strategy-trainer"
       ],
@@ -55,7 +55,7 @@
       "isFork": true,
       "updatedAt": "2026-12-01T01:09:51Z",
       "pushedAt": "2026-12-01T01:09:56Z",
-      "activityScore": 76136
+      "activityScore": 75120
     },
     {
       "name": "hcom",
@@ -77,7 +77,7 @@
       "isFork": true,
       "updatedAt": "2026-12-04T05:24:21Z",
       "pushedAt": "2026-12-04T05:27:59Z",
-      "activityScore": 64477
+      "activityScore": 64461
     },
     {
       "name": "fitting-room",
@@ -98,28 +98,28 @@
       "isFork": false,
       "updatedAt": "2026-12-03T01:57:35Z",
       "pushedAt": "2026-12-03T02:02:15Z",
-      "activityScore": 60287
+      "activityScore": 60271
     },
     {
-      "name": "safeagents-eval",
-      "fullName": "Enferlain/safeagents-eval",
-      "url": "https://github.com/Enferlain/safeagents-eval",
-      "description": "safeagents eval for hermes, trial plugin",
-      "commits": 48,
+      "name": "openspec-arch",
+      "fullName": "Enferlain/openspec-arch",
+      "url": "https://github.com/Enferlain/openspec-arch",
+      "description": "openspec extension",
+      "commits": 56,
       "totalCommits": null,
-      "recentCommits": 48,
+      "recentCommits": 56,
       "refs": [
-        "authorization-evidence-contract",
+        "__dolt_remote_info__",
         "main"
       ],
       "scannedBranches": 2,
       "stars": 0,
       "forks": 0,
-      "language": "Python",
+      "language": "TypeScript",
       "isFork": false,
-      "updatedAt": "2026-12-03T21:09:25Z",
-      "pushedAt": "2026-12-03T21:09:40Z",
-      "activityScore": 49315
+      "updatedAt": "2026-12-05T05:08:58Z",
+      "pushedAt": "2026-12-05T05:08:59Z",
+      "activityScore": 57346
     }
   ]
 }

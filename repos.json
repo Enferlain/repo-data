@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T07:46:09.123Z",
+  "generatedAt": "2026-12-06T20:41:01.851Z",
   "username": "Enferlain",
   "maxAgeDays": 30,
   "source": "github-repo-branches-user-commits-since",
@@ -33,9 +33,9 @@
       "forks": 0,
       "language": "Python",
       "isFork": false,
-      "updatedAt": "2026-12-06T06:44:46Z",
-      "pushedAt": "2026-12-06T07:05:27Z",
-      "activityScore": 109349
+      "updatedAt": "2026-12-06T16:13:26Z",
+      "pushedAt": "2026-12-06T16:19:30Z",
+      "activityScore": 109344
     },
     {
       "name": "hermes-safeagents",
@@ -56,16 +56,16 @@
       "isFork": false,
       "updatedAt": "2026-12-06T05:26:31Z",
       "pushedAt": "2026-12-06T05:51:14Z",
-      "activityScore": 81347
+      "activityScore": 81328
     },
     {
       "name": "sd-scripts",
       "fullName": "Enferlain/sd-scripts",
       "url": "https://github.com/Enferlain/sd-scripts",
       "description": "Personal fork of sd-scripts, adding features and modifications of interest.",
-      "commits": 73,
+      "commits": 72,
       "totalCommits": null,
-      "recentCommits": 73,
+      "recentCommits": 72,
       "refs": [
         "model-strategy-trainer"
       ],
@@ -76,7 +76,7 @@
       "isFork": true,
       "updatedAt": "2026-12-01T01:09:51Z",
       "pushedAt": "2026-12-01T01:09:56Z",
-      "activityScore": 74085
+      "activityScore": 73067
     },
     {
       "name": "hcom",
@@ -98,28 +98,28 @@
       "isFork": true,
       "updatedAt": "2026-12-04T05:24:21Z",
       "pushedAt": "2026-12-04T05:27:59Z",
-      "activityScore": 64427
+      "activityScore": 64408
     },
     {
-      "name": "fitting-room",
-      "fullName": "Enferlain/fitting-room",
-      "url": "https://github.com/Enferlain/fitting-room",
-      "description": "benchmarks for my use cases",
+      "name": "openspec-arch",
+      "fullName": "Enferlain/openspec-arch",
+      "url": "https://github.com/Enferlain/openspec-arch",
+      "description": "openspec extension",
       "commits": 59,
       "totalCommits": null,
       "recentCommits": 59,
       "refs": [
-        "benchmark-foundation",
+        "__dolt_remote_info__",
         "main"
       ],
       "scannedBranches": 2,
       "stars": 0,
       "forks": 0,
-      "language": "",
+      "language": "TypeScript",
       "isFork": false,
-      "updatedAt": "2026-12-03T01:57:35Z",
-      "pushedAt": "2026-12-03T02:02:15Z",
-      "activityScore": 60237
+      "updatedAt": "2026-12-06T18:57:09Z",
+      "pushedAt": "2026-12-06T18:57:09Z",
+      "activityScore": 60347
     }
   ]
 }

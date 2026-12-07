@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T20:41:01.851Z",
+  "generatedAt": "2026-12-07T08:29:35.978Z",
   "username": "Enferlain",
   "maxAgeDays": 30,
   "source": "github-repo-branches-user-commits-since",
@@ -35,16 +35,16 @@
       "isFork": false,
       "updatedAt": "2026-12-06T16:13:26Z",
       "pushedAt": "2026-12-06T16:19:30Z",
-      "activityScore": 109344
+      "activityScore": 109326
     },
     {
       "name": "hermes-safeagents",
       "fullName": "Enferlain/hermes-safeagents",
       "url": "https://github.com/Enferlain/hermes-safeagents",
       "description": "Hermes plugin: SafeAgents-powered local security observation, review and replay (log-only)",
-      "commits": 80,
+      "commits": 87,
       "totalCommits": null,
-      "recentCommits": 80,
+      "recentCommits": 87,
       "refs": [
         "evidence-collector",
         "main"
@@ -54,9 +54,9 @@
       "forks": 0,
       "language": "Python",
       "isFork": false,
-      "updatedAt": "2026-12-06T05:26:31Z",
-      "pushedAt": "2026-12-06T05:51:14Z",
-      "activityScore": 81328
+      "updatedAt": "2026-12-07T02:09:05Z",
+      "pushedAt": "2026-12-07T02:11:21Z",
+      "activityScore": 88341
     },
     {
       "name": "sd-scripts",
@@ -76,7 +76,7 @@
       "isFork": true,
       "updatedAt": "2026-12-01T01:09:51Z",
       "pushedAt": "2026-12-01T01:09:56Z",
-      "activityScore": 73067
+      "activityScore": 73049
     },
     {
       "name": "hcom",
@@ -98,7 +98,7 @@
       "isFork": true,
       "updatedAt": "2026-12-04T05:24:21Z",
       "pushedAt": "2026-12-04T05:27:59Z",
-      "activityScore": 64408
+      "activityScore": 64391
     },
     {
       "name": "openspec-arch",
@@ -119,7 +119,7 @@
       "isFork": false,
       "updatedAt": "2026-12-06T18:57:09Z",
       "pushedAt": "2026-12-06T18:57:09Z",
-      "activityScore": 60347
+      "activityScore": 60330
     }
   ]
 }

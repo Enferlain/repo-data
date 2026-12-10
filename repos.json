@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T11:38:22.731Z",
+  "generatedAt": "2026-12-10T03:16:38.108Z",
   "username": "Enferlain",
   "maxAgeDays": 30,
   "source": "github-repo-branches-user-commits-since",
@@ -17,13 +17,35 @@
   },
   "repos": [
     {
+      "name": "hermes-safeagents",
+      "fullName": "Enferlain/hermes-safeagents",
+      "url": "https://github.com/Enferlain/hermes-safeagents",
+      "description": "Hermes plugin: SafeAgents-powered local security observation, review and replay (log-only)",
+      "commits": 100,
+      "totalCommits": null,
+      "recentCommits": 100,
+      "refs": [
+        "evidence-collector",
+        "main",
+        "security-gate"
+      ],
+      "scannedBranches": 3,
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "isFork": false,
+      "updatedAt": "2026-12-10T00:23:43Z",
+      "pushedAt": "2026-12-10T00:26:34Z",
+      "activityScore": 101496
+    },
+    {
       "name": "data-processing",
       "fullName": "Enferlain/data-processing",
       "url": "https://github.com/Enferlain/data-processing",
       "description": "for all kinds of data for ml related stuff, or maybe not who knows",
-      "commits": 92,
+      "commits": 87,
       "totalCommits": null,
-      "recentCommits": 92,
+      "recentCommits": 87,
       "refs": [
         "__dolt_remote_info__",
         "main"
@@ -33,39 +55,18 @@
       "forks": 0,
       "language": "Python",
       "isFork": false,
-      "updatedAt": "2026-12-09T03:19:08Z",
-      "pushedAt": "2026-12-09T05:03:33Z",
-      "activityScore": 93338
-    },
-    {
-      "name": "hermes-safeagents",
-      "fullName": "Enferlain/hermes-safeagents",
-      "url": "https://github.com/Enferlain/hermes-safeagents",
-      "description": "Hermes plugin: SafeAgents-powered local security observation, review and replay (log-only)",
-      "commits": 87,
-      "totalCommits": null,
-      "recentCommits": 87,
-      "refs": [
-        "evidence-collector",
-        "main"
-      ],
-      "scannedBranches": 2,
-      "stars": 0,
-      "forks": 0,
-      "language": "Python",
-      "isFork": false,
-      "updatedAt": "2026-12-07T02:09:05Z",
-      "pushedAt": "2026-12-07T02:11:21Z",
-      "activityScore": 88266
+      "updatedAt": "2026-12-09T23:17:11Z",
+      "pushedAt": "2026-12-09T23:30:51Z",
+      "activityScore": 88344
     },
     {
       "name": "sd-scripts",
       "fullName": "Enferlain/sd-scripts",
       "url": "https://github.com/Enferlain/sd-scripts",
       "description": "Personal fork of sd-scripts, adding features and modifications of interest.",
-      "commits": 72,
+      "commits": 69,
       "totalCommits": null,
-      "recentCommits": 72,
+      "recentCommits": 69,
       "refs": [
         "model-strategy-trainer"
       ],
@@ -76,7 +77,7 @@
       "isFork": true,
       "updatedAt": "2026-12-01T01:09:51Z",
       "pushedAt": "2026-12-01T01:09:56Z",
-      "activityScore": 72975
+      "activityScore": 69952
     },
     {
       "name": "hcom",
@@ -98,7 +99,7 @@
       "isFork": true,
       "updatedAt": "2026-12-04T05:24:21Z",
       "pushedAt": "2026-12-04T05:27:59Z",
-      "activityScore": 64316
+      "activityScore": 64293
     },
     {
       "name": "openspec-arch",
@@ -119,7 +120,7 @@
       "isFork": false,
       "updatedAt": "2026-12-06T18:57:09Z",
       "pushedAt": "2026-12-06T18:57:09Z",
-      "activityScore": 60256
+      "activityScore": 60233
     }
   ]
 }

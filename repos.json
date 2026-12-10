@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T03:16:38.108Z",
+  "generatedAt": "2026-12-10T23:01:21.211Z",
   "username": "Enferlain",
   "maxAgeDays": 30,
   "source": "github-repo-branches-user-commits-since",
@@ -21,9 +21,9 @@
       "fullName": "Enferlain/hermes-safeagents",
       "url": "https://github.com/Enferlain/hermes-safeagents",
       "description": "Hermes plugin: SafeAgents-powered local security observation, review and replay (log-only)",
-      "commits": 100,
+      "commits": 106,
       "totalCommits": null,
-      "recentCommits": 100,
+      "recentCommits": 106,
       "refs": [
         "evidence-collector",
         "main",
@@ -34,9 +34,9 @@
       "forks": 0,
       "language": "Python",
       "isFork": false,
-      "updatedAt": "2026-12-10T00:23:43Z",
-      "pushedAt": "2026-12-10T00:26:34Z",
-      "activityScore": 101496
+      "updatedAt": "2026-12-10T07:38:04Z",
+      "pushedAt": "2026-12-10T07:45:39Z",
+      "activityScore": 107478
     },
     {
       "name": "data-processing",
@@ -57,36 +57,16 @@
       "isFork": false,
       "updatedAt": "2026-12-09T23:17:11Z",
       "pushedAt": "2026-12-09T23:30:51Z",
-      "activityScore": 88344
-    },
-    {
-      "name": "sd-scripts",
-      "fullName": "Enferlain/sd-scripts",
-      "url": "https://github.com/Enferlain/sd-scripts",
-      "description": "Personal fork of sd-scripts, adding features and modifications of interest.",
-      "commits": 69,
-      "totalCommits": null,
-      "recentCommits": 69,
-      "refs": [
-        "model-strategy-trainer"
-      ],
-      "scannedBranches": 15,
-      "stars": 1,
-      "forks": 0,
-      "language": "Python",
-      "isFork": true,
-      "updatedAt": "2026-12-01T01:09:51Z",
-      "pushedAt": "2026-12-01T01:09:56Z",
-      "activityScore": 69952
+      "activityScore": 88315
     },
     {
       "name": "hcom",
       "fullName": "Enferlain/hcom",
       "url": "https://github.com/Enferlain/hcom",
       "description": "Let AI agents message, watch, and spawn each other across terminals. Claude Code, Codex, Antigravity CLI, Cursor CLI, OpenCode, Kilo, Pi, Kimi",
-      "commits": 63,
+      "commits": 77,
       "totalCommits": null,
-      "recentCommits": 63,
+      "recentCommits": 77,
       "refs": [
         "__dolt_remote_info__",
         "main",
@@ -97,9 +77,29 @@
       "forks": 0,
       "language": "Rust",
       "isFork": true,
-      "updatedAt": "2026-12-04T05:24:21Z",
-      "pushedAt": "2026-12-04T05:27:59Z",
-      "activityScore": 64293
+      "updatedAt": "2026-12-10T18:01:49Z",
+      "pushedAt": "2026-12-10T22:14:38Z",
+      "activityScore": 78493
+    },
+    {
+      "name": "sd-scripts",
+      "fullName": "Enferlain/sd-scripts",
+      "url": "https://github.com/Enferlain/sd-scripts",
+      "description": "Personal fork of sd-scripts, adding features and modifications of interest.",
+      "commits": 64,
+      "totalCommits": null,
+      "recentCommits": 64,
+      "refs": [
+        "model-strategy-trainer"
+      ],
+      "scannedBranches": 15,
+      "stars": 1,
+      "forks": 0,
+      "language": "Python",
+      "isFork": true,
+      "updatedAt": "2026-12-01T01:09:51Z",
+      "pushedAt": "2026-12-01T01:09:56Z",
+      "activityScore": 64923
     },
     {
       "name": "openspec-arch",
@@ -120,7 +120,7 @@
       "isFork": false,
       "updatedAt": "2026-12-06T18:57:09Z",
       "pushedAt": "2026-12-06T18:57:09Z",
-      "activityScore": 60233
+      "activityScore": 60204
     }
   ]
 }

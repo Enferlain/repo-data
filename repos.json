@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T23:01:21.211Z",
+  "generatedAt": "2026-12-11T15:20:22.686Z",
   "username": "Enferlain",
   "maxAgeDays": 30,
   "source": "github-repo-branches-user-commits-since",
@@ -21,9 +21,9 @@
       "fullName": "Enferlain/hermes-safeagents",
       "url": "https://github.com/Enferlain/hermes-safeagents",
       "description": "Hermes plugin: SafeAgents-powered local security observation, review and replay (log-only)",
-      "commits": 106,
+      "commits": 104,
       "totalCommits": null,
-      "recentCommits": 106,
+      "recentCommits": 104,
       "refs": [
         "evidence-collector",
         "main",
@@ -36,37 +36,16 @@
       "isFork": false,
       "updatedAt": "2026-12-10T07:38:04Z",
       "pushedAt": "2026-12-10T07:45:39Z",
-      "activityScore": 107478
-    },
-    {
-      "name": "data-processing",
-      "fullName": "Enferlain/data-processing",
-      "url": "https://github.com/Enferlain/data-processing",
-      "description": "for all kinds of data for ml related stuff, or maybe not who knows",
-      "commits": 87,
-      "totalCommits": null,
-      "recentCommits": 87,
-      "refs": [
-        "__dolt_remote_info__",
-        "main"
-      ],
-      "scannedBranches": 2,
-      "stars": 0,
-      "forks": 0,
-      "language": "Python",
-      "isFork": false,
-      "updatedAt": "2026-12-09T23:17:11Z",
-      "pushedAt": "2026-12-09T23:30:51Z",
-      "activityScore": 88315
+      "activityScore": 105454
     },
     {
       "name": "hcom",
       "fullName": "Enferlain/hcom",
       "url": "https://github.com/Enferlain/hcom",
       "description": "Let AI agents message, watch, and spawn each other across terminals. Claude Code, Codex, Antigravity CLI, Cursor CLI, OpenCode, Kilo, Pi, Kimi",
-      "commits": 77,
+      "commits": 84,
       "totalCommits": null,
-      "recentCommits": 77,
+      "recentCommits": 84,
       "refs": [
         "__dolt_remote_info__",
         "main",
@@ -77,18 +56,38 @@
       "forks": 0,
       "language": "Rust",
       "isFork": true,
-      "updatedAt": "2026-12-10T18:01:49Z",
-      "pushedAt": "2026-12-10T22:14:38Z",
-      "activityScore": 78493
+      "updatedAt": "2026-12-11T05:43:10Z",
+      "pushedAt": "2026-12-11T08:12:13Z",
+      "activityScore": 85486
+    },
+    {
+      "name": "data-processing",
+      "fullName": "Enferlain/data-processing",
+      "url": "https://github.com/Enferlain/data-processing",
+      "description": "for all kinds of data for ml related stuff, or maybe not who knows",
+      "commits": 83,
+      "totalCommits": null,
+      "recentCommits": 83,
+      "refs": [
+        "main"
+      ],
+      "scannedBranches": 2,
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "isFork": false,
+      "updatedAt": "2026-12-11T09:15:08Z",
+      "pushedAt": "2026-12-11T09:29:50Z",
+      "activityScore": 84191
     },
     {
       "name": "sd-scripts",
       "fullName": "Enferlain/sd-scripts",
       "url": "https://github.com/Enferlain/sd-scripts",
       "description": "Personal fork of sd-scripts, adding features and modifications of interest.",
-      "commits": 64,
+      "commits": 62,
       "totalCommits": null,
-      "recentCommits": 64,
+      "recentCommits": 62,
       "refs": [
         "model-strategy-trainer"
       ],
@@ -99,7 +98,7 @@
       "isFork": true,
       "updatedAt": "2026-12-01T01:09:51Z",
       "pushedAt": "2026-12-01T01:09:56Z",
-      "activityScore": 64923
+      "activityScore": 62899
     },
     {
       "name": "openspec-arch",
@@ -120,7 +119,7 @@
       "isFork": false,
       "updatedAt": "2026-12-06T18:57:09Z",
       "pushedAt": "2026-12-06T18:57:09Z",
-      "activityScore": 60204
+      "activityScore": 60180
     }
   ]
 }

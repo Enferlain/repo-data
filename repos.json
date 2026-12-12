@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T15:20:22.686Z",
+  "generatedAt": "2026-12-12T09:43:36.531Z",
   "username": "Enferlain",
   "maxAgeDays": 30,
   "source": "github-repo-branches-user-commits-since",
@@ -21,9 +21,9 @@
       "fullName": "Enferlain/hermes-safeagents",
       "url": "https://github.com/Enferlain/hermes-safeagents",
       "description": "Hermes plugin: SafeAgents-powered local security observation, review and replay (log-only)",
-      "commits": 104,
+      "commits": 106,
       "totalCommits": null,
-      "recentCommits": 104,
+      "recentCommits": 106,
       "refs": [
         "evidence-collector",
         "main",
@@ -34,9 +34,9 @@
       "forks": 0,
       "language": "Python",
       "isFork": false,
-      "updatedAt": "2026-12-10T07:38:04Z",
-      "pushedAt": "2026-12-10T07:45:39Z",
-      "activityScore": 105454
+      "updatedAt": "2026-12-11T14:11:40Z",
+      "pushedAt": "2026-12-11T20:18:53Z",
+      "activityScore": 107472
     },
     {
       "name": "hcom",
@@ -58,16 +58,16 @@
       "isFork": true,
       "updatedAt": "2026-12-11T05:43:10Z",
       "pushedAt": "2026-12-11T08:12:13Z",
-      "activityScore": 85486
+      "activityScore": 85459
     },
     {
       "name": "data-processing",
       "fullName": "Enferlain/data-processing",
       "url": "https://github.com/Enferlain/data-processing",
       "description": "for all kinds of data for ml related stuff, or maybe not who knows",
-      "commits": 83,
+      "commits": 81,
       "totalCommits": null,
-      "recentCommits": 83,
+      "recentCommits": 81,
       "refs": [
         "main"
       ],
@@ -76,9 +76,9 @@
       "forks": 0,
       "language": "Python",
       "isFork": false,
-      "updatedAt": "2026-12-11T09:15:08Z",
-      "pushedAt": "2026-12-11T09:29:50Z",
-      "activityScore": 84191
+      "updatedAt": "2026-12-11T20:34:14Z",
+      "pushedAt": "2026-12-11T20:56:01Z",
+      "activityScore": 82181
     },
     {
       "name": "sd-scripts",
@@ -98,7 +98,7 @@
       "isFork": true,
       "updatedAt": "2026-12-01T01:09:51Z",
       "pushedAt": "2026-12-01T01:09:56Z",
-      "activityScore": 62899
+      "activityScore": 62873
     },
     {
       "name": "openspec-arch",
@@ -119,7 +119,7 @@
       "isFork": false,
       "updatedAt": "2026-12-06T18:57:09Z",
       "pushedAt": "2026-12-06T18:57:09Z",
-      "activityScore": 60180
+      "activityScore": 60153
     }
   ]
 }

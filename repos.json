@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T04:37:57.527Z",
+  "generatedAt": "2026-12-13T21:53:35.723Z",
   "username": "Enferlain",
   "maxAgeDays": 30,
   "source": "github-repo-branches-user-commits-since",
@@ -21,9 +21,9 @@
       "fullName": "Enferlain/hermes-safeagents",
       "url": "https://github.com/Enferlain/hermes-safeagents",
       "description": "Hermes plugin: SafeAgents-powered local security observation, review and replay (log-only)",
-      "commits": 101,
+      "commits": 93,
       "totalCommits": null,
-      "recentCommits": 101,
+      "recentCommits": 93,
       "refs": [
         "evidence-collector",
         "main",
@@ -36,7 +36,7 @@
       "isFork": false,
       "updatedAt": "2026-12-11T14:11:40Z",
       "pushedAt": "2026-12-11T20:18:53Z",
-      "activityScore": 102444
+      "activityScore": 94419
     },
     {
       "name": "data-processing",
@@ -56,7 +56,7 @@
       "isFork": false,
       "updatedAt": "2026-12-12T18:57:20Z",
       "pushedAt": "2026-12-13T01:50:22Z",
-      "activityScore": 87186
+      "activityScore": 87161
     },
     {
       "name": "hcom",
@@ -78,7 +78,7 @@
       "isFork": true,
       "updatedAt": "2026-12-11T05:43:10Z",
       "pushedAt": "2026-12-11T08:12:13Z",
-      "activityScore": 85432
+      "activityScore": 85406
     },
     {
       "name": "openspec-arch",
@@ -99,7 +99,7 @@
       "isFork": false,
       "updatedAt": "2026-12-06T18:57:09Z",
       "pushedAt": "2026-12-06T18:57:09Z",
-      "activityScore": 60126
+      "activityScore": 60101
     },
     {
       "name": "fitting-room",
@@ -120,7 +120,7 @@
       "isFork": false,
       "updatedAt": "2026-12-03T01:57:35Z",
       "pushedAt": "2026-12-03T02:02:15Z",
-      "activityScore": 59996
+      "activityScore": 59971
     }
   ]
 }

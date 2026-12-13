@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T09:43:36.531Z",
+  "generatedAt": "2026-12-13T04:37:57.527Z",
   "username": "Enferlain",
   "maxAgeDays": 30,
   "source": "github-repo-branches-user-commits-since",
@@ -21,9 +21,9 @@
       "fullName": "Enferlain/hermes-safeagents",
       "url": "https://github.com/Enferlain/hermes-safeagents",
       "description": "Hermes plugin: SafeAgents-powered local security observation, review and replay (log-only)",
-      "commits": 106,
+      "commits": 101,
       "totalCommits": null,
-      "recentCommits": 106,
+      "recentCommits": 101,
       "refs": [
         "evidence-collector",
         "main",
@@ -36,7 +36,27 @@
       "isFork": false,
       "updatedAt": "2026-12-11T14:11:40Z",
       "pushedAt": "2026-12-11T20:18:53Z",
-      "activityScore": 107472
+      "activityScore": 102444
+    },
+    {
+      "name": "data-processing",
+      "fullName": "Enferlain/data-processing",
+      "url": "https://github.com/Enferlain/data-processing",
+      "description": "for all kinds of data for ml related stuff, or maybe not who knows",
+      "commits": 86,
+      "totalCommits": null,
+      "recentCommits": 86,
+      "refs": [
+        "main"
+      ],
+      "scannedBranches": 2,
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "isFork": false,
+      "updatedAt": "2026-12-12T18:57:20Z",
+      "pushedAt": "2026-12-13T01:50:22Z",
+      "activityScore": 87186
     },
     {
       "name": "hcom",
@@ -58,47 +78,7 @@
       "isFork": true,
       "updatedAt": "2026-12-11T05:43:10Z",
       "pushedAt": "2026-12-11T08:12:13Z",
-      "activityScore": 85459
-    },
-    {
-      "name": "data-processing",
-      "fullName": "Enferlain/data-processing",
-      "url": "https://github.com/Enferlain/data-processing",
-      "description": "for all kinds of data for ml related stuff, or maybe not who knows",
-      "commits": 81,
-      "totalCommits": null,
-      "recentCommits": 81,
-      "refs": [
-        "main"
-      ],
-      "scannedBranches": 2,
-      "stars": 0,
-      "forks": 0,
-      "language": "Python",
-      "isFork": false,
-      "updatedAt": "2026-12-11T20:34:14Z",
-      "pushedAt": "2026-12-11T20:56:01Z",
-      "activityScore": 82181
-    },
-    {
-      "name": "sd-scripts",
-      "fullName": "Enferlain/sd-scripts",
-      "url": "https://github.com/Enferlain/sd-scripts",
-      "description": "Personal fork of sd-scripts, adding features and modifications of interest.",
-      "commits": 62,
-      "totalCommits": null,
-      "recentCommits": 62,
-      "refs": [
-        "model-strategy-trainer"
-      ],
-      "scannedBranches": 15,
-      "stars": 1,
-      "forks": 0,
-      "language": "Python",
-      "isFork": true,
-      "updatedAt": "2026-12-01T01:09:51Z",
-      "pushedAt": "2026-12-01T01:09:56Z",
-      "activityScore": 62873
+      "activityScore": 85432
     },
     {
       "name": "openspec-arch",
@@ -119,7 +99,28 @@
       "isFork": false,
       "updatedAt": "2026-12-06T18:57:09Z",
       "pushedAt": "2026-12-06T18:57:09Z",
-      "activityScore": 60153
+      "activityScore": 60126
+    },
+    {
+      "name": "fitting-room",
+      "fullName": "Enferlain/fitting-room",
+      "url": "https://github.com/Enferlain/fitting-room",
+      "description": "benchmarks for my use cases",
+      "commits": 59,
+      "totalCommits": null,
+      "recentCommits": 59,
+      "refs": [
+        "benchmark-foundation",
+        "main"
+      ],
+      "scannedBranches": 2,
+      "stars": 0,
+      "forks": 0,
+      "language": "",
+      "isFork": false,
+      "updatedAt": "2026-12-03T01:57:35Z",
+      "pushedAt": "2026-12-03T02:02:15Z",
+      "activityScore": 59996
     }
   ]
 }

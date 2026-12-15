@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T14:25:50.953Z",
+  "generatedAt": "2026-12-15T14:06:16.141Z",
   "username": "Enferlain",
   "maxAgeDays": 30,
   "source": "github-repo-branches-user-commits-since",
@@ -21,9 +21,9 @@
       "fullName": "Enferlain/hermes-safeagents",
       "url": "https://github.com/Enferlain/hermes-safeagents",
       "description": "Hermes plugin: SafeAgents-powered local security observation, review and replay (log-only)",
-      "commits": 95,
+      "commits": 96,
       "totalCommits": null,
-      "recentCommits": 95,
+      "recentCommits": 96,
       "refs": [
         "evidence-collector",
         "main",
@@ -34,9 +34,29 @@
       "forks": 0,
       "language": "Python",
       "isFork": false,
-      "updatedAt": "2026-12-14T13:45:13Z",
-      "pushedAt": "2026-12-14T13:45:18Z",
-      "activityScore": 96499
+      "updatedAt": "2026-12-14T13:54:37Z",
+      "pushedAt": "2026-12-14T15:18:02Z",
+      "activityScore": 97465
+    },
+    {
+      "name": "data-processing",
+      "fullName": "Enferlain/data-processing",
+      "url": "https://github.com/Enferlain/data-processing",
+      "description": "for all kinds of data for ml related stuff, or maybe not who knows",
+      "commits": 86,
+      "totalCommits": null,
+      "recentCommits": 86,
+      "refs": [
+        "main"
+      ],
+      "scannedBranches": 2,
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "isFork": false,
+      "updatedAt": "2026-12-15T02:47:52Z",
+      "pushedAt": "2026-12-15T05:53:53Z",
+      "activityScore": 87184
     },
     {
       "name": "hcom",
@@ -58,57 +78,16 @@
       "isFork": true,
       "updatedAt": "2026-12-11T05:43:10Z",
       "pushedAt": "2026-12-11T08:12:13Z",
-      "activityScore": 85382
-    },
-    {
-      "name": "data-processing",
-      "fullName": "Enferlain/data-processing",
-      "url": "https://github.com/Enferlain/data-processing",
-      "description": "for all kinds of data for ml related stuff, or maybe not who knows",
-      "commits": 84,
-      "totalCommits": null,
-      "recentCommits": 84,
-      "refs": [
-        "main"
-      ],
-      "scannedBranches": 2,
-      "stars": 0,
-      "forks": 0,
-      "language": "Python",
-      "isFork": false,
-      "updatedAt": "2026-12-14T10:29:18Z",
-      "pushedAt": "2026-12-14T13:07:02Z",
-      "activityScore": 85194
-    },
-    {
-      "name": "openspec-arch",
-      "fullName": "Enferlain/openspec-arch",
-      "url": "https://github.com/Enferlain/openspec-arch",
-      "description": "openspec extension",
-      "commits": 59,
-      "totalCommits": null,
-      "recentCommits": 59,
-      "refs": [
-        "__dolt_remote_info__",
-        "main"
-      ],
-      "scannedBranches": 2,
-      "stars": 0,
-      "forks": 0,
-      "language": "TypeScript",
-      "isFork": false,
-      "updatedAt": "2026-12-06T18:57:09Z",
-      "pushedAt": "2026-12-06T18:57:09Z",
-      "activityScore": 60077
+      "activityScore": 85348
     },
     {
       "name": "fitting-room",
       "fullName": "Enferlain/fitting-room",
       "url": "https://github.com/Enferlain/fitting-room",
       "description": "benchmarks for my use cases",
-      "commits": 59,
+      "commits": 67,
       "totalCommits": null,
-      "recentCommits": 59,
+      "recentCommits": 67,
       "refs": [
         "benchmark-foundation",
         "main"
@@ -118,9 +97,30 @@
       "forks": 0,
       "language": "",
       "isFork": false,
-      "updatedAt": "2026-12-03T01:57:35Z",
-      "pushedAt": "2026-12-03T02:02:15Z",
-      "activityScore": 59947
+      "updatedAt": "2026-12-15T08:24:49Z",
+      "pushedAt": "2026-12-15T08:32:33Z",
+      "activityScore": 68342
+    },
+    {
+      "name": "pytortch-backend-experiments",
+      "fullName": "Enferlain/pytortch-backend-experiments",
+      "url": "https://github.com/Enferlain/pytortch-backend-experiments",
+      "description": "",
+      "commits": 60,
+      "totalCommits": null,
+      "recentCommits": 60,
+      "refs": [
+        "migrate/cubecl-cubek-tile-reduce",
+        "scoreboard-and-consolidation-plan"
+      ],
+      "scannedBranches": 4,
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "isFork": false,
+      "updatedAt": "2026-12-15T05:54:07Z",
+      "pushedAt": "2026-12-15T05:54:59Z",
+      "activityScore": 61338
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T14:06:16.141Z",
+  "generatedAt": "2026-12-16T08:40:49.974Z",
   "username": "Enferlain",
   "maxAgeDays": 30,
   "source": "github-repo-branches-user-commits-since",
@@ -36,27 +36,7 @@
       "isFork": false,
       "updatedAt": "2026-12-14T13:54:37Z",
       "pushedAt": "2026-12-14T15:18:02Z",
-      "activityScore": 97465
-    },
-    {
-      "name": "data-processing",
-      "fullName": "Enferlain/data-processing",
-      "url": "https://github.com/Enferlain/data-processing",
-      "description": "for all kinds of data for ml related stuff, or maybe not who knows",
-      "commits": 86,
-      "totalCommits": null,
-      "recentCommits": 86,
-      "refs": [
-        "main"
-      ],
-      "scannedBranches": 2,
-      "stars": 0,
-      "forks": 0,
-      "language": "Python",
-      "isFork": false,
-      "updatedAt": "2026-12-15T02:47:52Z",
-      "pushedAt": "2026-12-15T05:53:53Z",
-      "activityScore": 87184
+      "activityScore": 97438
     },
     {
       "name": "hcom",
@@ -78,7 +58,48 @@
       "isFork": true,
       "updatedAt": "2026-12-11T05:43:10Z",
       "pushedAt": "2026-12-11T08:12:13Z",
-      "activityScore": 85348
+      "activityScore": 85321
+    },
+    {
+      "name": "data-processing",
+      "fullName": "Enferlain/data-processing",
+      "url": "https://github.com/Enferlain/data-processing",
+      "description": "for all kinds of data for ml related stuff, or maybe not who knows",
+      "commits": 81,
+      "totalCommits": null,
+      "recentCommits": 81,
+      "refs": [
+        "main"
+      ],
+      "scannedBranches": 2,
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "isFork": false,
+      "updatedAt": "2026-12-15T20:24:28Z",
+      "pushedAt": "2026-12-15T20:26:11Z",
+      "activityScore": 82182
+    },
+    {
+      "name": "pytortch-backend-experiments",
+      "fullName": "Enferlain/pytortch-backend-experiments",
+      "url": "https://github.com/Enferlain/pytortch-backend-experiments",
+      "description": "",
+      "commits": 69,
+      "totalCommits": null,
+      "recentCommits": 69,
+      "refs": [
+        "migrate/cubecl-cubek-tile-reduce",
+        "scoreboard-and-consolidation-plan"
+      ],
+      "scannedBranches": 4,
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "isFork": false,
+      "updatedAt": "2026-12-15T19:39:14Z",
+      "pushedAt": "2026-12-15T19:46:58Z",
+      "activityScore": 70331
     },
     {
       "name": "fitting-room",
@@ -99,28 +120,7 @@
       "isFork": false,
       "updatedAt": "2026-12-15T08:24:49Z",
       "pushedAt": "2026-12-15T08:32:33Z",
-      "activityScore": 68342
-    },
-    {
-      "name": "pytortch-backend-experiments",
-      "fullName": "Enferlain/pytortch-backend-experiments",
-      "url": "https://github.com/Enferlain/pytortch-backend-experiments",
-      "description": "",
-      "commits": 60,
-      "totalCommits": null,
-      "recentCommits": 60,
-      "refs": [
-        "migrate/cubecl-cubek-tile-reduce",
-        "scoreboard-and-consolidation-plan"
-      ],
-      "scannedBranches": 4,
-      "stars": 0,
-      "forks": 0,
-      "language": "Python",
-      "isFork": false,
-      "updatedAt": "2026-12-15T05:54:07Z",
-      "pushedAt": "2026-12-15T05:54:59Z",
-      "activityScore": 61338
+      "activityScore": 68315
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T13:23:23.659Z",
+  "generatedAt": "2026-12-17T22:13:38.942Z",
   "username": "Enferlain",
   "maxAgeDays": 30,
   "source": "github-repo-branches-user-commits-since",
@@ -17,13 +17,34 @@
   },
   "repos": [
     {
+      "name": "pytortch-backend-experiments",
+      "fullName": "Enferlain/pytortch-backend-experiments",
+      "url": "https://github.com/Enferlain/pytortch-backend-experiments",
+      "description": "",
+      "commits": 99,
+      "totalCommits": null,
+      "recentCommits": 99,
+      "refs": [
+        "migrate/cubecl-cubek-tile-reduce",
+        "scoreboard-and-consolidation-plan"
+      ],
+      "scannedBranches": 4,
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "isFork": false,
+      "updatedAt": "2026-12-17T20:33:04Z",
+      "pushedAt": "2026-12-17T21:50:47Z",
+      "activityScore": 100348
+    },
+    {
       "name": "hermes-safeagents",
       "fullName": "Enferlain/hermes-safeagents",
       "url": "https://github.com/Enferlain/hermes-safeagents",
       "description": "Hermes plugin: SafeAgents-powered local security observation, review and replay (log-only)",
-      "commits": 96,
+      "commits": 88,
       "totalCommits": null,
-      "recentCommits": 96,
+      "recentCommits": 88,
       "refs": [
         "evidence-collector",
         "main",
@@ -36,28 +57,7 @@
       "isFork": false,
       "updatedAt": "2026-12-14T13:54:37Z",
       "pushedAt": "2026-12-14T15:18:02Z",
-      "activityScore": 97396
-    },
-    {
-      "name": "pytortch-backend-experiments",
-      "fullName": "Enferlain/pytortch-backend-experiments",
-      "url": "https://github.com/Enferlain/pytortch-backend-experiments",
-      "description": "",
-      "commits": 88,
-      "totalCommits": null,
-      "recentCommits": 88,
-      "refs": [
-        "migrate/cubecl-cubek-tile-reduce",
-        "scoreboard-and-consolidation-plan"
-      ],
-      "scannedBranches": 4,
-      "stars": 0,
-      "forks": 0,
-      "language": "Python",
-      "isFork": false,
-      "updatedAt": "2026-12-16T19:49:20Z",
-      "pushedAt": "2026-12-16T20:11:16Z",
-      "activityScore": 89324
+      "activityScore": 89383
     },
     {
       "name": "hcom",
@@ -79,16 +79,16 @@
       "isFork": true,
       "updatedAt": "2026-12-11T05:43:10Z",
       "pushedAt": "2026-12-11T08:12:13Z",
-      "activityScore": 85279
+      "activityScore": 85266
     },
     {
       "name": "data-processing",
       "fullName": "Enferlain/data-processing",
       "url": "https://github.com/Enferlain/data-processing",
       "description": "for all kinds of data for ml related stuff, or maybe not who knows",
-      "commits": 76,
+      "commits": 78,
       "totalCommits": null,
-      "recentCommits": 76,
+      "recentCommits": 78,
       "refs": [
         "main"
       ],
@@ -97,29 +97,30 @@
       "forks": 0,
       "language": "Python",
       "isFork": false,
-      "updatedAt": "2026-12-15T20:24:28Z",
-      "pushedAt": "2026-12-15T20:26:11Z",
-      "activityScore": 77140
+      "updatedAt": "2026-12-17T15:22:26Z",
+      "pushedAt": "2026-12-17T15:40:44Z",
+      "activityScore": 79190
     },
     {
-      "name": "fitting-room",
-      "fullName": "Enferlain/fitting-room",
-      "url": "https://github.com/Enferlain/fitting-room",
-      "description": "benchmarks for my use cases",
-      "commits": 62,
+      "name": "openspec-arch",
+      "fullName": "Enferlain/openspec-arch",
+      "url": "https://github.com/Enferlain/openspec-arch",
+      "description": "openspec extension",
+      "commits": 59,
       "totalCommits": null,
-      "recentCommits": 62,
+      "recentCommits": 59,
       "refs": [
-        "benchmark-foundation"
+        "__dolt_remote_info__",
+        "main"
       ],
       "scannedBranches": 2,
       "stars": 0,
       "forks": 0,
-      "language": "",
+      "language": "TypeScript",
       "isFork": false,
-      "updatedAt": "2026-12-17T06:55:41Z",
-      "pushedAt": "2026-12-17T08:30:52Z",
-      "activityScore": 63191
+      "updatedAt": "2026-12-06T18:57:09Z",
+      "pushedAt": "2026-12-06T18:57:09Z",
+      "activityScore": 59960
     }
   ]
 }

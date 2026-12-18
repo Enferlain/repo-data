@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T05:33:57.249Z",
+  "generatedAt": "2026-12-18T12:57:58.474Z",
   "username": "Enferlain",
   "maxAgeDays": 30,
   "source": "github-repo-branches-user-commits-since",
@@ -35,7 +35,7 @@
       "isFork": false,
       "updatedAt": "2026-12-17T20:33:04Z",
       "pushedAt": "2026-12-17T21:50:47Z",
-      "activityScore": 100337
+      "activityScore": 100326
     },
     {
       "name": "hermes-safeagents",
@@ -57,7 +57,7 @@
       "isFork": false,
       "updatedAt": "2026-12-14T13:54:37Z",
       "pushedAt": "2026-12-14T15:18:02Z",
-      "activityScore": 87372
+      "activityScore": 87361
     },
     {
       "name": "hcom",
@@ -79,7 +79,7 @@
       "isFork": true,
       "updatedAt": "2026-12-11T05:43:10Z",
       "pushedAt": "2026-12-11T08:12:13Z",
-      "activityScore": 85255
+      "activityScore": 85244
     },
     {
       "name": "data-processing",
@@ -99,7 +99,7 @@
       "isFork": false,
       "updatedAt": "2026-12-18T00:17:11Z",
       "pushedAt": "2026-12-18T05:08:23Z",
-      "activityScore": 84192
+      "activityScore": 84182
     },
     {
       "name": "openspec-arch",
@@ -120,7 +120,7 @@
       "isFork": false,
       "updatedAt": "2026-12-06T18:57:09Z",
       "pushedAt": "2026-12-06T18:57:09Z",
-      "activityScore": 59950
+      "activityScore": 59939
     }
   ]
 }

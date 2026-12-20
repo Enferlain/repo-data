@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T05:15:29.586Z",
+  "generatedAt": "2026-12-20T12:33:43.101Z",
   "username": "Enferlain",
   "maxAgeDays": 30,
   "source": "github-repo-branches-user-commits-since",
@@ -21,9 +21,9 @@
       "fullName": "Enferlain/hermes-safeagents",
       "url": "https://github.com/Enferlain/hermes-safeagents",
       "description": "Hermes plugin: SafeAgents-powered local security observation, review and replay (log-only)",
-      "commits": 103,
+      "commits": 104,
       "totalCommits": null,
-      "recentCommits": 103,
+      "recentCommits": 104,
       "refs": [
         "evidence-collector",
         "main",
@@ -34,9 +34,9 @@
       "forks": 0,
       "language": "Python",
       "isFork": false,
-      "updatedAt": "2026-12-19T22:27:28Z",
-      "pushedAt": "2026-12-19T22:31:26Z",
-      "activityScore": 104490
+      "updatedAt": "2026-12-20T05:47:06Z",
+      "pushedAt": "2026-12-20T08:02:30Z",
+      "activityScore": 105490
     },
     {
       "name": "pytortch-backend-experiments",
@@ -57,7 +57,27 @@
       "isFork": false,
       "updatedAt": "2026-12-17T23:47:07Z",
       "pushedAt": "2026-12-19T09:37:43Z",
-      "activityScore": 101272
+      "activityScore": 101261
+    },
+    {
+      "name": "data-processing",
+      "fullName": "Enferlain/data-processing",
+      "url": "https://github.com/Enferlain/data-processing",
+      "description": "for all kinds of data for ml related stuff, or maybe not who knows",
+      "commits": 86,
+      "totalCommits": null,
+      "recentCommits": 86,
+      "refs": [
+        "main"
+      ],
+      "scannedBranches": 2,
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "isFork": false,
+      "updatedAt": "2026-12-20T10:49:16Z",
+      "pushedAt": "2026-12-20T12:12:43Z",
+      "activityScore": 87197
     },
     {
       "name": "hcom",
@@ -79,27 +99,7 @@
       "isFork": true,
       "updatedAt": "2026-12-11T05:43:10Z",
       "pushedAt": "2026-12-11T08:12:13Z",
-      "activityScore": 85186
-    },
-    {
-      "name": "data-processing",
-      "fullName": "Enferlain/data-processing",
-      "url": "https://github.com/Enferlain/data-processing",
-      "description": "for all kinds of data for ml related stuff, or maybe not who knows",
-      "commits": 80,
-      "totalCommits": null,
-      "recentCommits": 80,
-      "refs": [
-        "main"
-      ],
-      "scannedBranches": 2,
-      "stars": 0,
-      "forks": 0,
-      "language": "Python",
-      "isFork": false,
-      "updatedAt": "2026-12-19T03:55:33Z",
-      "pushedAt": "2026-12-19T09:20:29Z",
-      "activityScore": 81163
+      "activityScore": 85175
     },
     {
       "name": "openspec-arch",
@@ -120,7 +120,7 @@
       "isFork": false,
       "updatedAt": "2026-12-06T18:57:09Z",
       "pushedAt": "2026-12-06T18:57:09Z",
-      "activityScore": 59880
+      "activityScore": 59869
     }
   ]
 }

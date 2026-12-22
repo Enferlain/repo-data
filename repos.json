@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T14:18:09.262Z",
+  "generatedAt": "2026-12-22T23:16:00.511Z",
   "username": "Enferlain",
   "maxAgeDays": 30,
   "source": "github-repo-branches-user-commits-since",
@@ -16,6 +16,27 @@
     "minRecentCommits": 1
   },
   "repos": [
+    {
+      "name": "pytortch-backend-experiments",
+      "fullName": "Enferlain/pytortch-backend-experiments",
+      "url": "https://github.com/Enferlain/pytortch-backend-experiments",
+      "description": "",
+      "commits": 121,
+      "totalCommits": null,
+      "recentCommits": 121,
+      "refs": [
+        "migrate/cubecl-cubek-tile-reduce",
+        "scoreboard-and-consolidation-plan"
+      ],
+      "scannedBranches": 4,
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "isFork": false,
+      "updatedAt": "2026-12-22T21:44:45Z",
+      "pushedAt": "2026-12-22T21:45:11Z",
+      "activityScore": 122348
+    },
     {
       "name": "hermes-safeagents",
       "fullName": "Enferlain/hermes-safeagents",
@@ -36,37 +57,16 @@
       "isFork": false,
       "updatedAt": "2026-12-21T17:37:33Z",
       "pushedAt": "2026-12-21T19:06:32Z",
-      "activityScore": 113470
-    },
-    {
-      "name": "pytortch-backend-experiments",
-      "fullName": "Enferlain/pytortch-backend-experiments",
-      "url": "https://github.com/Enferlain/pytortch-backend-experiments",
-      "description": "",
-      "commits": 106,
-      "totalCommits": null,
-      "recentCommits": 106,
-      "refs": [
-        "migrate/cubecl-cubek-tile-reduce",
-        "scoreboard-and-consolidation-plan"
-      ],
-      "scannedBranches": 4,
-      "stars": 0,
-      "forks": 0,
-      "language": "Python",
-      "isFork": false,
-      "updatedAt": "2026-12-22T12:55:44Z",
-      "pushedAt": "2026-12-22T12:55:50Z",
-      "activityScore": 107348
+      "activityScore": 113457
     },
     {
       "name": "data-processing",
       "fullName": "Enferlain/data-processing",
       "url": "https://github.com/Enferlain/data-processing",
       "description": "for all kinds of data for ml related stuff, or maybe not who knows",
-      "commits": 89,
+      "commits": 93,
       "totalCommits": null,
-      "recentCommits": 89,
+      "recentCommits": 93,
       "refs": [
         "main"
       ],
@@ -75,18 +75,18 @@
       "forks": 0,
       "language": "Python",
       "isFork": false,
-      "updatedAt": "2026-12-21T19:31:23Z",
-      "pushedAt": "2026-12-21T20:29:01Z",
-      "activityScore": 90173
+      "updatedAt": "2026-12-22T17:18:04Z",
+      "pushedAt": "2026-12-22T18:38:53Z",
+      "activityScore": 94191
     },
     {
       "name": "hcom",
       "fullName": "Enferlain/hcom",
       "url": "https://github.com/Enferlain/hcom",
       "description": "Let AI agents message, watch, and spawn each other across terminals. Claude Code, Codex, Antigravity CLI, Cursor CLI, OpenCode, Kilo, Pi, Kimi",
-      "commits": 70,
+      "commits": 63,
       "totalCommits": null,
-      "recentCommits": 70,
+      "recentCommits": 63,
       "refs": [
         "__dolt_remote_info__",
         "patches/upstream-de33e31"
@@ -98,7 +98,7 @@
       "isFork": true,
       "updatedAt": "2026-12-11T05:43:10Z",
       "pushedAt": "2026-12-11T08:12:13Z",
-      "activityScore": 70952
+      "activityScore": 63939
     },
     {
       "name": "cloudreve",
@@ -118,7 +118,7 @@
       "isFork": true,
       "updatedAt": "2026-12-21T17:05:31Z",
       "pushedAt": "2026-12-21T17:06:54Z",
-      "activityScore": 62169
+      "activityScore": 62156
     }
   ]
 }

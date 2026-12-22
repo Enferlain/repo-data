@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T15:42:58.555Z",
+  "generatedAt": "2026-12-22T00:46:40.510Z",
   "username": "Enferlain",
   "maxAgeDays": 30,
   "source": "github-repo-branches-user-commits-since",
@@ -21,9 +21,9 @@
       "fullName": "Enferlain/hermes-safeagents",
       "url": "https://github.com/Enferlain/hermes-safeagents",
       "description": "Hermes plugin: SafeAgents-powered local security observation, review and replay (log-only)",
-      "commits": 111,
+      "commits": 112,
       "totalCommits": null,
-      "recentCommits": 111,
+      "recentCommits": 112,
       "refs": [
         "evidence-collector",
         "main",
@@ -34,9 +34,9 @@
       "forks": 0,
       "language": "Python",
       "isFork": false,
-      "updatedAt": "2026-12-21T11:00:24Z",
-      "pushedAt": "2026-12-21T11:20:43Z",
-      "activityScore": 112493
+      "updatedAt": "2026-12-21T17:37:33Z",
+      "pushedAt": "2026-12-21T19:06:32Z",
+      "activityScore": 113490
     },
     {
       "name": "pytortch-backend-experiments",
@@ -57,7 +57,7 @@
       "isFork": false,
       "updatedAt": "2026-12-17T23:47:07Z",
       "pushedAt": "2026-12-19T09:37:43Z",
-      "activityScore": 101222
+      "activityScore": 101209
     },
     {
       "name": "data-processing",
@@ -75,18 +75,18 @@
       "forks": 0,
       "language": "Python",
       "isFork": false,
-      "updatedAt": "2026-12-20T22:03:40Z",
-      "pushedAt": "2026-12-20T23:31:49Z",
-      "activityScore": 91174
+      "updatedAt": "2026-12-21T19:31:23Z",
+      "pushedAt": "2026-12-21T20:29:01Z",
+      "activityScore": 91192
     },
     {
       "name": "hcom",
       "fullName": "Enferlain/hcom",
       "url": "https://github.com/Enferlain/hcom",
       "description": "Let AI agents message, watch, and spawn each other across terminals. Claude Code, Codex, Antigravity CLI, Cursor CLI, OpenCode, Kilo, Pi, Kimi",
-      "commits": 77,
+      "commits": 71,
       "totalCommits": null,
-      "recentCommits": 77,
+      "recentCommits": 71,
       "refs": [
         "__dolt_remote_info__",
         "patches/upstream-de33e31"
@@ -98,28 +98,27 @@
       "isFork": true,
       "updatedAt": "2026-12-11T05:43:10Z",
       "pushedAt": "2026-12-11T08:12:13Z",
-      "activityScore": 77985
+      "activityScore": 71972
     },
     {
-      "name": "openspec-arch",
-      "fullName": "Enferlain/openspec-arch",
-      "url": "https://github.com/Enferlain/openspec-arch",
-      "description": "openspec extension",
-      "commits": 59,
+      "name": "cloudreve",
+      "fullName": "Enferlain/cloudreve",
+      "url": "https://github.com/Enferlain/cloudreve",
+      "description": "Self-hosted file management and sharing system, supports multiple storage providers",
+      "commits": 61,
       "totalCommits": null,
-      "recentCommits": 59,
+      "recentCommits": 61,
       "refs": [
-        "__dolt_remote_info__",
-        "main"
+        "master"
       ],
-      "scannedBranches": 2,
+      "scannedBranches": 1,
       "stars": 0,
       "forks": 0,
       "language": "TypeScript",
-      "isFork": false,
-      "updatedAt": "2026-12-06T18:57:09Z",
-      "pushedAt": "2026-12-06T18:57:09Z",
-      "activityScore": 59830
+      "isFork": true,
+      "updatedAt": "2026-12-21T17:05:31Z",
+      "pushedAt": "2026-12-21T17:06:54Z",
+      "activityScore": 62189
     }
   ]
 }

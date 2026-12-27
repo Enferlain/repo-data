@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T13:34:23.096Z",
+  "generatedAt": "2026-12-27T22:26:03.431Z",
   "username": "Enferlain",
   "maxAgeDays": 30,
   "source": "github-repo-branches-user-commits-since",
@@ -21,9 +21,9 @@
       "fullName": "Enferlain/pytortch-backend-experiments",
       "url": "https://github.com/Enferlain/pytortch-backend-experiments",
       "description": "",
-      "commits": 140,
+      "commits": 143,
       "totalCommits": null,
-      "recentCommits": 140,
+      "recentCommits": 143,
       "refs": [
         "migrate/cubecl-cubek-tile-reduce",
         "scoreboard-and-consolidation-plan"
@@ -33,18 +33,18 @@
       "forks": 0,
       "language": "Python",
       "isFork": false,
-      "updatedAt": "2026-12-27T12:55:05Z",
-      "pushedAt": "2026-12-27T12:55:09Z",
-      "activityScore": 141349
+      "updatedAt": "2026-12-27T21:34:19Z",
+      "pushedAt": "2026-12-27T21:34:30Z",
+      "activityScore": 144349
     },
     {
       "name": "hermes-safeagents",
       "fullName": "Enferlain/hermes-safeagents",
       "url": "https://github.com/Enferlain/hermes-safeagents",
       "description": "Hermes plugin: SafeAgents-powered local security observation, review and replay (log-only)",
-      "commits": 119,
+      "commits": 123,
       "totalCommits": null,
-      "recentCommits": 119,
+      "recentCommits": 123,
       "refs": [
         "evidence-collector",
         "main",
@@ -55,18 +55,18 @@
       "forks": 0,
       "language": "Python",
       "isFork": false,
-      "updatedAt": "2026-12-26T18:28:49Z",
-      "pushedAt": "2026-12-26T19:10:06Z",
-      "activityScore": 120472
+      "updatedAt": "2026-12-27T17:13:39Z",
+      "pushedAt": "2026-12-27T17:13:58Z",
+      "activityScore": 124492
     },
     {
       "name": "data-processing",
       "fullName": "Enferlain/data-processing",
       "url": "https://github.com/Enferlain/data-processing",
       "description": "for all kinds of data for ml related stuff, or maybe not who knows",
-      "commits": 98,
+      "commits": 99,
       "totalCommits": null,
-      "recentCommits": 98,
+      "recentCommits": 99,
       "refs": [
         "main"
       ],
@@ -75,9 +75,9 @@
       "forks": 0,
       "language": "Python",
       "isFork": false,
-      "updatedAt": "2026-12-23T18:20:59Z",
-      "pushedAt": "2026-12-23T18:21:09Z",
-      "activityScore": 99067
+      "updatedAt": "2026-12-27T18:29:12Z",
+      "pushedAt": "2026-12-27T18:29:31Z",
+      "activityScore": 100194
     },
     {
       "name": "cloudreve",
@@ -97,28 +97,28 @@
       "isFork": true,
       "updatedAt": "2026-12-21T17:05:31Z",
       "pushedAt": "2026-12-21T17:06:54Z",
-      "activityScore": 61995
+      "activityScore": 61982
     },
     {
-      "name": "hcom",
-      "fullName": "Enferlain/hcom",
-      "url": "https://github.com/Enferlain/hcom",
-      "description": "Let AI agents message, watch, and spawn each other across terminals. Claude Code, Codex, Antigravity CLI, Cursor CLI, OpenCode, Kilo, Pi, Kimi",
-      "commits": 60,
+      "name": "openspec-arch",
+      "fullName": "Enferlain/openspec-arch",
+      "url": "https://github.com/Enferlain/openspec-arch",
+      "description": "openspec extension",
+      "commits": 59,
       "totalCommits": null,
-      "recentCommits": 60,
+      "recentCommits": 59,
       "refs": [
         "__dolt_remote_info__",
-        "patches/upstream-de33e31"
+        "main"
       ],
-      "scannedBranches": 9,
+      "scannedBranches": 2,
       "stars": 0,
       "forks": 0,
-      "language": "Rust",
-      "isFork": true,
-      "updatedAt": "2026-12-27T11:39:25Z",
-      "pushedAt": "2026-12-27T11:39:25Z",
-      "activityScore": 61347
+      "language": "TypeScript",
+      "isFork": false,
+      "updatedAt": "2026-12-06T18:57:09Z",
+      "pushedAt": "2026-12-06T18:57:09Z",
+      "activityScore": 59610
     }
   ]
 }
